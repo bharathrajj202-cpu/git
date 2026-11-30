@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Hello from Console App!");
+﻿Console.WriteLine("Hello from Console App Git!");
